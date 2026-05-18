@@ -1,0 +1,360 @@
+/* =========================================================
+   Modulo 06 - WebDesign Portfolio
+   Ficheiro: css/style.css
+   Conteudos: cores, fontes, seletores, classes, IDs,
+   Box Model, Flexbox, Grid, hover e transicoes.
+   ========================================================= */
+
+:root {
+  --cor-primaria: #2563eb;
+  --cor-secundaria: #7c3aed;
+  --cor-destaque: #f97316;
+  --cor-fundo: #f8fafc;
+  --cor-superficie: #ffffff;
+  --cor-texto: #1e293b;
+  --cor-texto-suave: #64748b;
+  --cor-borda: #dbe3ef;
+  --sombra: 0 18px 45px rgba(15, 23, 42, 0.12);
+  --raio: 22px;
+  --transicao: all 0.3s ease;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.7;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: min(1120px, 92%);
+  margin: 0 auto;
+}
+
+.cabecalho {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eff6ff 0%, #f5f3ff 45%, #fff7ed 100%);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.menu {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 0;
+}
+
+.logo {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: var(--cor-primaria);
+}
+
+.logo span {
+  color: var(--cor-destaque);
+}
+
+.menu-lista {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.menu-lista a {
+  font-weight: 500;
+  color: var(--cor-texto-suave);
+  transition: var(--transicao);
+}
+
+.menu-lista a:hover {
+  color: var(--cor-primaria);
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 48px;
+  padding: 80px 0 110px;
+}
+
+.hero-texto {
+  flex: 1 1 58%;
+}
+
+.etiqueta {
+  display: inline-block;
+  margin-bottom: 14px;
+  padding: 8px 14px;
+  border: 1px solid rgba(37, 99, 235, 0.18);
+  border-radius: 999px;
+  background-color: rgba(37, 99, 235, 0.08);
+  color: var(--cor-primaria);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero h1 {
+  max-width: 720px;
+  margin-bottom: 20px;
+  font-size: clamp(2.5rem, 6vw, 4.9rem);
+  line-height: 1.05;
+  letter-spacing: -0.06em;
+}
+
+.hero p {
+  max-width: 660px;
+  color: var(--cor-texto-suave);
+  font-size: 1.05rem;
+}
+
+.hero-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 34px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 12px 22px;
+  border: 2px solid transparent;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: var(--transicao);
+}
+
+.btn-principal {
+  background: linear-gradient(135deg, var(--cor-primaria), var(--cor-secundaria));
+  color: #ffffff;
+  box-shadow: 0 12px 30px rgba(37, 99, 235, 0.28);
+}
+
+.btn-principal:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 38px rgba(37, 99, 235, 0.36);
+}
+
+.btn-secundario {
+  background-color: var(--cor-superficie);
+  color: var(--cor-primaria);
+  border-color: rgba(37, 99, 235, 0.2);
+}
+
+.btn-secundario:hover {
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+.hero-card {
+  flex: 1 1 36%;
+  padding: 34px;
+  border: 1px solid rgba(124, 58, 237, 0.16);
+  border-radius: var(--raio);
+  background-color: rgba(255, 255, 255, 0.82);
+  box-shadow: var(--sombra);
+  backdrop-filter: blur(12px);
+}
+
+#card-destaque {
+  border-top: 7px solid var(--cor-destaque);
+}
+
+.hero-card h2 {
+  margin-bottom: 14px;
+  font-size: 1.55rem;
+}
+
+.hero-card p {
+  margin-bottom: 22px;
+  color: var(--cor-texto-suave);
+}
+
+.hero-card li {
+  margin-bottom: 10px;
+  padding: 12px 14px;
+  border: 1px solid var(--cor-borda);
+  border-radius: 14px;
+  background-color: #f8fafc;
+  font-weight: 600;
+}
+
+.secao {
+  padding: 92px 0;
+}
+
+.secao-titulo {
+  max-width: 720px;
+  margin-bottom: 28px;
+}
+
+.secao-titulo.centro {
+  margin-right: auto;
+  margin-left: auto;
+  text-align: center;
+}
+
+.secao-titulo h2 {
+  font-size: clamp(2rem, 4vw, 3.1rem);
+  line-height: 1.15;
+  letter-spacing: -0.04em;
+}
+
+.sobre p {
+  max-width: 880px;
+  color: var(--cor-texto-suave);
+  font-size: 1.05rem;
+}
+
+.conceitos {
+  background-color: #ffffff;
+  border-top: 1px solid var(--cor-borda);
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 44px;
+}
+
+.card-conceito {
+  padding: 28px;
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio);
+  background-color: var(--cor-superficie);
+  transition: var(--transicao);
+}
+
+.card-conceito:hover {
+  transform: translateY(-8px);
+  border-color: rgba(37, 99, 235, 0.38);
+  box-shadow: var(--sombra);
+}
+
+.card-conceito.destaque {
+  background: linear-gradient(135deg, #eff6ff, #f5f3ff);
+}
+
+.numero {
+  display: inline-flex;
+  width: 46px;
+  height: 46px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  border-radius: 50%;
+  background-color: rgba(37, 99, 235, 0.1);
+  color: var(--cor-primaria);
+  font-weight: 700;
+}
+
+.card-conceito h3 {
+  margin-bottom: 10px;
+  font-size: 1.25rem;
+}
+
+.card-conceito p {
+  color: var(--cor-texto-suave);
+}
+
+.projeto-layout {
+  display: flex;
+  gap: 32px;
+  align-items: stretch;
+}
+
+.projeto-info {
+  flex: 1 1 36%;
+  padding: 34px;
+  border-radius: var(--raio);
+  background-color: var(--cor-texto);
+  color: #ffffff;
+}
+
+.projeto-info h3 {
+  margin-bottom: 14px;
+  font-size: 1.7rem;
+}
+
+.projeto-info p {
+  margin-bottom: 28px;
+  color: #cbd5e1;
+}
+
+.galeria-grid {
+  flex: 1 1 64%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-auto-rows: minmax(180px, auto);
+  gap: 20px;
+}
+
+.galeria-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  min-height: 190px;
+  padding: 26px;
+  border-radius: var(--raio);
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.88), rgba(124, 58, 237, 0.86)),
+              radial-gradient(circle at top left, #ffffff 0, transparent 32%);
+  color: #ffffff;
+  overflow: hidden;
+  transition: var(--transicao);
+}
+
+.galeria-item:hover {
+  transform: scale(1.03);
+}
+
+.item-maior {
+  grid-row: span 2;
+}
+
+.galeria-item h4 {
+  margin-bottom: 8px;
+  font-size: 1.35rem;
+}
+
+.rodape {
+  padding: 44px 0;
+  background-color: #0f172a;
+  color: #ffffff;
+}
+
+.rodape-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.rodape p {
+  color: #cbd5e1;
+}

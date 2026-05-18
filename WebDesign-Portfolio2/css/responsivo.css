@@ -1,0 +1,132 @@
+/* =========================================================
+   Modulo 06 - WebDesign Portfolio
+   Ficheiro: css/responsive.css
+   Conteudos: media queries para mobile, tablet e desktop.
+   ========================================================= */
+
+/* Tablets e ecras medios */
+@media (max-width: 900px) {
+  .menu {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .menu-lista {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 54px 0 84px;
+  }
+
+  .hero-card {
+    width: 100%;
+  }
+
+  .cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .projeto-layout {
+    flex-direction: column;
+  }
+
+  .projeto-info,
+  .galeria-grid {
+    width: 100%;
+  }
+}
+
+/* Telemoveis */
+@media (max-width: 600px) {
+  .container {
+    width: min(100% - 28px, 1120px);
+  }
+
+  .cabecalho {
+    min-height: auto;
+  }
+
+  .menu {
+    padding: 22px 0;
+  }
+
+  .logo {
+    font-size: 1.15rem;
+  }
+
+  .menu-lista {
+    gap: 10px;
+    font-size: 0.9rem;
+  }
+
+  .hero {
+    gap: 30px;
+    padding: 40px 0 64px;
+  }
+
+  .hero h1 {
+    font-size: 2.45rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+  }
+
+  .hero-botoes {
+    flex-direction: column;
+  }
+
+  .btn {
+    width: 100%;
+  }
+
+  .hero-card,
+  .card-conceito,
+  .projeto-info,
+  .galeria-item {
+    padding: 22px;
+  }
+
+  .secao {
+    padding: 64px 0;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .galeria-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .item-maior {
+    grid-row: auto;
+  }
+
+  .rodape-conteudo {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* Ecras grandes */
+@media (min-width: 1200px) {
+  .hero {
+    padding-top: 100px;
+  }
+
+  .cards-grid {
+    gap: 28px;
+  }
+
+  .galeria-item {
+    min-height: 220px;
+  }
+}

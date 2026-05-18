@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modulo 06 | WebDesign Portfolio</title>
+   <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <header class="cabecalho" id="inicio">
+    <nav class="menu container">
+      <a class="logo" href="#inicio">WebDesign<span>Portfolio</span></a>
+      <ul class="menu-lista">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#conceitos">Conceitos</a></li>
+        <li><a href="#projeto">Projeto</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <section class="hero container">
+      <div class="hero-texto">
+        <p class="etiqueta">Módulo 06 · CSS, Flexbox, Grid e Responsividade</p>
+        <h1>Projeto final integrador de Web Design</h1>
+        <p>
+          Página desenvolvida para demonstrar a aplicação prática de estilos CSS,
+          classes, IDs, Box Model, Flexbox, Grid, botões interativos e design responsivo.
+        </p>
+        <div class="hero-botoes">
+          <a class="btn btn-principal" href="#projeto">Ver projeto</a>
+          <a class="btn btn-secundario" href="#conceitos">Conceitos usados</a>
+        </div>
+      </div>
+
+      <div class="hero-card" id="card-destaque">
+        <h2>Entrega organizada</h2>
+        <p>Estrutura com HTML e CSS separados, mantendo boas práticas de organização.</p>
+        <ul>
+          <li>index.html</li>
+          <li>css/style.css</li>
+          <li>css/responsive.css</li>
+        </ul>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="secao sobre container" id="sobre">
+      <div class="secao-titulo">
+        <p class="etiqueta">Sobre a atividade</p>
+        <h2>Objetivo do módulo</h2>
+      </div>
+      <p>
+        O objetivo deste projeto é reunir, numa única página, os principais conceitos
+        estudados durante o módulo. A página foi construída com marcação semântica,
+        estilos personalizados, efeitos de interação e adaptação visual para diferentes
+        tamanhos de ecrã.
+      </p>
+    </section>
+
+    <section class="secao conceitos" id="conceitos">
+      <div class="container">
+        <div class="secao-titulo centro">
+          <p class="etiqueta">Conteúdos aplicados</p>
+          <h2>Conceitos demonstrados no projeto</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="card-conceito">
+            <span class="numero">01</span>
+            <h3>CSS e seletores</h3>
+            <p>Aplicação de cores, fontes, seletores de elemento, classes e IDs.</p>
+          </article>
+
+          <article class="card-conceito destaque">
+            <span class="numero">02</span>
+            <h3>Box Model</h3>
+            <p>Uso de padding, margin, border e border-radius para organizar os blocos.</p>
+          </article>
+
+          <article class="card-conceito">
+            <span class="numero">03</span>
+            <h3>Flexbox</h3>
+            <p>Construção do cabeçalho, menu e alinhamentos internos com flexibilidade.</p>
+          </article>
+
+          <article class="card-conceito">
+            <span class="numero">04</span>
+            <h3>CSS Grid</h3>
+            <p>Organização dos cartões e da galeria em grelhas adaptáveis.</p>
+          </article>
+
+          <article class="card-conceito">
+            <span class="numero">05</span>
+            <h3>Responsividade</h3>
+            <p>Media queries para mobile, tablet e desktop, garantindo boa navegação.</p>
+          </article>
+
+          <article class="card-conceito">
+            <span class="numero">06</span>
+            <h3>Interatividade</h3>
+            <p>Botões e cartões com efeitos hover e transições suaves.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao projeto container" id="projeto">
+      <div class="secao-titulo">
+        <p class="etiqueta">Projeto final</p>
+        <h2>Galeria responsiva do portefólio</h2>
+      </div>
+
+      <div class="projeto-layout">
+        <article class="projeto-info">
+          <h3>Interface adaptável</h3>
+          <p>
+            Esta área utiliza uma combinação de Flexbox e Grid para apresentar conteúdo
+            de forma clara. Em ecrãs maiores, os elementos ficam lado a lado; em ecrãs
+            menores, passam a ocupar uma única coluna.
+          </p>
+          <a class="btn btn-principal" href="#contato">Solicitar contacto</a>
+        </article>
+
+        <div class="galeria-grid">
+          <div class="galeria-item item-maior">
+            <h4>Desktop</h4>
+            <p>Layout amplo e organizado.</p>
+          </div>
+          <div class="galeria-item">
+            <h4>Tablet</h4>
+            <p>Grelha ajustável.</p>
+          </div>
+          <div class="galeria-item">
+            <h4>Mobile</h4>
+            <p>Conteúdo em coluna.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape" id="contato">
+    <div class="container rodape-conteudo">
+      <div>
+        <h2>WebDesign Portfolio</h2>
+        <p>Projeto desenvolvido para o Módulo 06.</p>
+      </div>
+      <a class="btn btn-secundario" href="#inicio">Voltar ao início</a>
+    </div>
+  </footer>
+</body>
+</html>
